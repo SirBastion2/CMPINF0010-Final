@@ -7,3 +7,5 @@ This repo is for the CMPINF0010 final assignment; we determined that the best ne
 **Wealth:** Data used was for the total income of all households combined per neighborhood and number of households per neighborhood. https://data.wprdc.org/dataset/pittsburgh-american-community-survey-2015-miscellaneous-data/resource/b119be7e-1c70-4bbe-bf34-2056fef533ec 
 
 **Education:** Data was used to pinpoint specific neighborhoods with the highest rates of attained education from pre-high school, to post-graduate degrees. https://data.wprdc.org/dataset/neighborhoods-with-snap-data
+
+**Crime:** Data was used to find the neighborhoods with the lowest amount of crime by collecting the amount of infractions, misdemeanors, and felonies. https://data.wprdc.org/dataset/pbp_arrest_data_2024_2025/resource/e419c20c-8df4-4729-830c-e49427a656e0
