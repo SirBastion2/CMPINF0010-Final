@@ -1,0 +1,7 @@
+# Team Name:
+**Members:** Sebastian Villalba (SEV81@pitt.edu), Johnny, Amir, Jermaine
+
+This repo is for the CMPINF0010 final assignment; we determined that the best neighborhood in Pittsburgh was Allegheny West using data from WPRDC with the metrics of crime, wealth, and education.
+
+# Datasets
+**Wealth:** Data used was for the total income of all households combined per neighborhood and number of households per neighborhood. https://data.wprdc.org/dataset/pittsburgh-american-community-survey-2015-miscellaneous-data/resource/b119be7e-1c70-4bbe-bf34-2056fef533ec 
