@@ -1,4 +1,4 @@
-# Team Name:
+# Team Name: The Exceptions
 **Members:** Sebastian Villalba (SEV81@pitt.edu), Johnny, Amir, Jermaine
 
 This repo is for the CMPINF0010 final assignment; we determined that the best neighborhood in Pittsburgh was Allegheny West using data from WPRDC with the metrics of crime, wealth, and education.
