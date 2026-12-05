@@ -2,7 +2,7 @@
 **Members:** Sebastian Villalba (SEV81@pitt.edu), Johnny Lovas (JDL195@pitt.edu), Amir Wilson (atw89@pitt.edu), Jermaine Brown (jvb49@pitt.edu)
 **Group Number: 50**
 
-**File Owners:** Wealth.ipynb (Sebastian), BestEducatedNeighborhood.ipynb (Johnny), PGHCrimeData.ipynb (Amir / Jermaine), CompositeBest.ipynb (group)
+**File Owners:** Wealth.ipynb (Sebastian), BestEducatedNeighborhood.ipynb (Johnny), PGHCrimeData.ipynb (Amir / Jermaine), CompositeBest (1).ipynb (group)
 
 This repo is for the CMPINF0010 final assignment; we determined that the best neighborhood in Pittsburgh was Allegheny West using data from WPRDC with the metrics of crime, wealth, and education.
 
